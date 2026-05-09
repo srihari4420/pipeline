@@ -57,7 +57,7 @@ tfl-pipeline/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/your-username/tfl-tube-status-pipeline.git
+git clone https://github.com/srihari4420/tfl-tube-status-pipeline.git
 cd tfl-tube-status-pipeline
 ```
 
@@ -70,7 +70,7 @@ Register at https://api-portal.tfl.gov.uk and subscribe to the "500 Requests per
 ```
 TFL_API_KEY=your_key_here
 AIRFLOW_UID=50000
-FERNET_KEY=ZmDfcTF7_60GrrY167zsiPd67pEvs0aGOv2oasOM1Pg=
+FERNET_KEY=""
 DB_HOST=tfl-postgres
 DB_NAME=tfl_db
 DB_USER=postgres
@@ -135,7 +135,6 @@ One row per tube line per fetch:
 
 ## What I'd improve
 
-- Fix the Docker networking so Airflow fetches directly from TFL — that removes the Windows Task Scheduler workaround entirely
 - Add a dbt layer for data modelling between raw and processed
 - Email alerts when a line has been disrupted for more than two hours
 - Deploy to AWS or GCP so it runs without needing my laptop on
