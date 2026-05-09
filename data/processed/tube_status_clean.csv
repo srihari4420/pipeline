@@ -1,0 +1,12 @@
+line_id,line_name,status,disruption_reason,timestamp,date,hour,day_of_week,is_disrupted
+bakerloo,Bakerloo,Good Service,,2026-05-09 16:00:02,2026-05-09,16,Saturday,0
+central,Central,Part Suspended,Central Line: No service between Leytonstone and Hainault while we respond to a fire alert at Fairlop. GOOD SERVICE on the rest of the line. ,2026-05-09 16:00:02,2026-05-09,16,Saturday,1
+circle,Circle,Good Service,,2026-05-09 16:00:02,2026-05-09,16,Saturday,0
+district,District,Good Service,,2026-05-09 16:00:02,2026-05-09,16,Saturday,0
+hammersmith-city,Hammersmith & City,Good Service,,2026-05-09 16:00:02,2026-05-09,16,Saturday,0
+jubilee,Jubilee,Good Service,,2026-05-09 16:00:02,2026-05-09,16,Saturday,0
+metropolitan,Metropolitan,Good Service,,2026-05-09 16:00:02,2026-05-09,16,Saturday,0
+northern,Northern,Severe Delays,"Northern Line: Severe delays due to an earlier signal failure at Finchley Central. London Buses, London Trams and Southeastern are accepting valid tickets via any reasonable route.  ",2026-05-09 16:00:02,2026-05-09,16,Saturday,1
+piccadilly,Piccadilly,Part Closure,"PICCADILLY LINE: Saturday 9 and Sunday 10 May, including Friday and Saturday Night Tube, no service between Cockfosters and Heathrow (All Terminals). Trains operate during the day between Acton Town and Uxbridge. Replacement buses operate.",2026-05-09 16:00:02,2026-05-09,16,Saturday,1
+victoria,Victoria,Severe Delays,"Victoria Line: Severe delays due to train cancellations. London Buses, Weaver line, Suffragette line and Southeastern are accepting valid tickets via any reasonable route. ",2026-05-09 16:00:02,2026-05-09,16,Saturday,1
+waterloo-city,Waterloo & City,Planned Closure,"Waterloo & City line: service operates 06:00 until 00:30, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays.",2026-05-09 16:00:02,2026-05-09,16,Saturday,1
